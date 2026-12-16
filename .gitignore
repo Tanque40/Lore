@@ -9,6 +9,7 @@ bin-int/
 *.slnx
 .vs/
 imgui.ini
+graphify-out/
 
 ################
 
